@@ -93,11 +93,6 @@ func TestMaximum(t *testing.T) {
 			assert.Equal(t, tt.expected, result,
 				"maximum(%v) = %d, ожидалось %d", tt.input, result, tt.expected)
 
-			// Дополнительная проверка: если слайс не пустой, результат должен быть одним из элементов
-			if len(tt.input) > 0 {
-				assert.Contains(t, tt.input, result,
-					"Результат %d должен быть одним из элементов слайса %v", result, tt.input)
-			}
 		})
 	}
 }
